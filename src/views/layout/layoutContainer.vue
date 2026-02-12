@@ -101,6 +101,7 @@ const handleCommand =(key)=>{
               <el-dropdown-item command="logout" :icon="SwitchButton"
                 >退出登录</el-dropdown-item
               >
+      
             </el-dropdown-menu>
           </template>
         </el-dropdown>
@@ -108,7 +109,7 @@ const handleCommand =(key)=>{
       <el-main>
         <router-view></router-view>
       </el-main>
-      <el-footer>大事件 ©2023 Created by 黑马程序员</el-footer>
+      <el-footer>大事件 ©2026 Created by CCCC</el-footer>
     </el-container>
   </el-container>
 </template>
